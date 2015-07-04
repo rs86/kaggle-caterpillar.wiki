@@ -6,4 +6,4 @@ This can be tested by running:
 
     select tube_assembly_id from train_set intersect select tube_assembly_id from test_set;
 
--- Are all tube assemblies from the test set available on tubes.csv?
+All tube assemblies from test_set are available in tube.csv.
